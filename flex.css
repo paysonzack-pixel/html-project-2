@@ -1,0 +1,55 @@
+.maincontainer{
+    background-color: #9dc3e7;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.secondarycontainer{
+    height: 90%;
+    width: 90%;
+    margin-top: 1.5rem;
+}
+.row{
+    height: 25%;
+    margin-bottom: 4%;
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+    
+}
+#oneleft{
+    width: 40%;
+    
+}
+#oneright{
+    width: 60%;
+    
+}
+#oneleft, #oneright, .two, #tworight, #threeleft, #threemiddle, #threeright{
+  height: 150px;
+    background-color: #fdda64;  
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.two{
+    width: 20%;
+}
+
+#tworight{
+    width: 20%;
+}
+
+#threeleft{
+    width: 30%;
+}
+
+#threemiddle{
+width: 50%;
+}
+
+#threeright{
+    width: 20%;
+}
